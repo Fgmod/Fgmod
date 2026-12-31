@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06150d"/><stop offset="1" stop-color="#0b2116"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="148" rx="12" fill="url(#g)" stroke="#168f58" stroke-width="2"/>
+<path d="M18 38H542" stroke="#164b32"/>
+<circle cx="23" cy="20" r="5" fill="#ff6058"/><circle cx="42" cy="20" r="5" fill="#ffbd2e"/><circle cx="61" cy="20" r="5" fill="#28c840"/>
+<text x="85" y="25" fill="#68c997" font-family="monospace" font-size="12">fgmod@github:~/projects</text>
+<text x="24" y="82" fill="#00ef89" font-family="monospace" font-size="13">[03]</text>
+<text x="72" y="82" fill="#d9ffe9" font-family="monospace" font-size="25" font-weight="bold">NEIMARK_SECURE</text>
+<text x="24" y="110" fill="#51c98b" font-family="monospace" font-size="13">SECURITY PROJECT</text>
+<text x="24" y="132" fill="#789c89" font-family="monospace" font-size="11">PYTHON  ·  SECURITY</text>
+<text x="515" y="125" fill="#00ef89" font-family="monospace" font-size="20">&gt;_</text>
+</svg>
