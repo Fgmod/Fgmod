@@ -2,21 +2,7 @@
 
 <div align="center">
 
-<pre>
-┌──────────────────────────────────────────────────────────────────────┐
-│  FGmod@github:~$ ./profile                                           │
-│                                                                      │
-│   ███████╗ ██████╗ ███╗   ███╗ ██████╗ ██████╗                      │
-│   ██╔════╝██╔════╝ ████╗ ████║██╔═══██╗██╔══██╗                     │
-│   █████╗  ██║  ███╗██╔████╔██║██║   ██║██║  ██║                     │
-│   ██╔══╝  ██║   ██║██║╚██╔╝██║██║   ██║██║  ██║                     │
-│   ██║     ╚██████╔╝██║ ╚═╝ ██║╚██████╔╝██████╔╝                     │
-│   ╚═╝      ╚═════╝ ╚═╝     ╚═╝ ╚═════╝ ╚═════╝                      │
-│                                                                      │
-│  SOFTWARE DEVELOPER  /  BACKEND  /  WEB  /  SECURITY                 │
-│  "Building useful things. Learning by making."                       │
-└──────────────────────────────────────────────────────────────────────┘
-</pre>
+<img src="assets/terminal-banner.svg" alt="Fgmod terminal banner" width="100%" />
 
 [ REPOSITORIES ](https://github.com/Fgmod?tab=repositories) · [ PORTFOLIO ](https://github.com/Fgmod/portfolio)
 
